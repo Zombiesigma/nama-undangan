@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b1020" />
+  <title>InviteLink — Generator Link Undangan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="InviteLink beranda">
+        <span class="brand-mark"><i></i><i></i><i></i><i></i></span>
+        <span>invite<span class="brand-light">link</span></span>
+      </a>
+      <span class="top-label"><span class="status-dot"></span> OFFLINE TOOL · NO ACCOUNT</span>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow"><span class="eyebrow-line"></span> WEDDING INVITATION TOOL</div>
+      <h1>Satu daftar nama.<br><span>Ratusan link undangan.</span></h1>
+      <p>Buat link personal untuk setiap tamu tanpa harus menyusunnya satu per satu. Masukkan nama, generate, lalu salin.</p>
+    </section>
+
+    <section class="workspace">
+      <div class="panel input-panel">
+        <div class="panel-heading">
+          <div><span class="step">01</span><h2>Atur undangan</h2></div>
+          <span class="tiny-label">KONFIGURASI</span>
+        </div>
+
+        <label for="baseUrl">URL utama undangan</label>
+        <div class="url-field">
+          <span class="url-prefix">↗</span>
+          <input id="baseUrl" type="url" value="https://undangan-yugis-yunita.web.id/" placeholder="https://domain-undangan.com/" spellcheck="false" />
+        </div>
+        <p class="hint">Gunakan alamat dasar website undangan. Generator akan menambahkan nama tamu di belakangnya.</p>
+
+        <div class="label-row">
+          <label for="names">Daftar nama tamu</label>
+          <span id="nameCount" class="count">0 nama</span>
+        </div>
+        <textarea id="names" spellcheck="false" placeholder="Guntur Padilah&#10;Faridz Maulana&#10;Kayana&#10;Andri"></textarea>
+        <div class="input-footer">
+          <span><span class="key">ENTER</span> satu nama per baris</span>
+          <button id="clearBtn" class="text-button" type="button">Bersihkan daftar</button>
+        </div>
+        <button id="generateBtn" class="primary-button" type="button">
+          <span>Generate link undangan</span><span class="button-arrow">↗</span>
+        </button>
+        <div class="privacy-note"><span>◈</span> Nama diproses langsung di browser. Tidak dikirim ke server.</div>
+      </div>
+
+      <div class="panel result-panel">
+        <div class="panel-heading result-heading">
+          <div><span class="step">02</span><h2>Hasil generator</h2></div>
+          <span id="resultBadge" class="result-badge">MENUNGGU INPUT</span>
+        </div>
+        <div id="emptyState" class="empty-state">
+          <div class="empty-graphic"><span class="graphic-link">↗</span><span class="graphic-orbit orbit-a"></span><span class="graphic-orbit orbit-b"></span></div>
+          <h3>Belum ada link dibuat</h3>
+          <p>Masukkan nama tamu di sebelah kiri, lalu tekan tombol generate.</p>
+        </div>
+        <div id="resultsArea" class="results-area" hidden>
+          <div class="results-toolbar">
+            <div><strong id="resultCount">0</strong><span> link berhasil dibuat</span></div>
+            <div class="toolbar-actions">
+              <button id="copyAllBtn" class="secondary-button" type="button">▣ <span>Salin semua</span></button>
+              <button id="downloadBtn" class="icon-button" type="button" title="Download CSV" aria-label="Download CSV">↓</button>
+            </div>
+          </div>
+          <div id="resultList" class="result-list"></div>
+          <div class="results-foot">
+            <span>LINK MENGGUNAKAN URL ENCODING</span>
+            <span id="duplicateNote"></span>
+          </div>
+        </div>
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>INVITELINK <span class="footer-muted">/ PERSONAL INVITATION GENERATOR</span></span>
+      <span>BUILT FOR SIMPLE THINGS THAT MATTER.</span>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
