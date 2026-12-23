@@ -42,7 +42,7 @@ function normalizeBaseUrl(value) {
 
 function createGuestUrl(base, name) {
   // encodeURIComponent mengubah spasi menjadi %20 dan karakter khusus menjadi encoding URL.
-  return `${base}/${encodeURIComponent(name)}`;
+  return `${base}/?to={encodeURIComponent(name)}`;
 }
 
 function showToast(message) {
