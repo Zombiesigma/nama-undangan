@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0b1020" />
-  <title>InviteLink — Generator Link Undangan</title>
+  <title>Generator Link Undangan</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,11 +18,11 @@
         <span class="brand-mark"><i></i><i></i><i></i><i></i></span>
         <span>invite<span class="brand-light">link</span></span>
       </a>
-      <span class="top-label"><span class="status-dot"></span> OFFLINE TOOL · NO ACCOUNT</span>
+      <span class="top-label"><span class="status-dot"></span>NO ACCOUNT</span>
     </header>
 
     <section class="intro">
-      <div class="eyebrow"><span class="eyebrow-line"></span> WEDDING INVITATION TOOL</div>
+      <div class="eyebrow"><span class="eyebrow-line"></span> WEDDING TOOL</div>
       <h1>Satu daftar nama.<br><span>Ratusan link undangan.</span></h1>
       <p>Buat link personal untuk setiap tamu tanpa harus menyusunnya satu per satu. Masukkan nama, generate, lalu salin.</p>
     </section>
@@ -45,7 +45,7 @@
           <label for="names">Daftar nama tamu</label>
           <span id="nameCount" class="count">0 nama</span>
         </div>
-        <textarea id="names" spellcheck="false" placeholder="Guntur Padilah&#10;Faridz Maulana&#10;Kayana&#10;Andri"></textarea>
+        <textarea id="names" spellcheck="false" placeholder="Asupken ngaran tamu undangan na didieu..."></textarea>
         <div class="input-footer">
           <span><span class="key">ENTER</span> satu nama per baris</span>
           <button id="clearBtn" class="text-button" type="button">Bersihkan daftar</button>
@@ -53,30 +53,30 @@
         <button id="generateBtn" class="primary-button" type="button">
           <span>Generate link undangan</span><span class="button-arrow">↗</span>
         </button>
-        <div class="privacy-note"><span>◈</span> Nama diproses langsung di browser. Tidak dikirim ke server.</div>
+        <div class="privacy-note"><span>◈</span> Ngaran diproses langsung dina browser. lain di server.</div>
       </div>
 
       <div class="panel result-panel">
         <div class="panel-heading result-heading">
-          <div><span class="step">02</span><h2>Hasil generator</h2></div>
-          <span id="resultBadge" class="result-badge">MENUNGGU INPUT</span>
+          <div><span class="step">02</span><h2>Hasilna</h2></div>
+          <span id="resultBadge" class="result-badge">NUNGGUAN INPUT</span>
         </div>
         <div id="emptyState" class="empty-state">
           <div class="empty-graphic"><span class="graphic-link">↗</span><span class="graphic-orbit orbit-a"></span><span class="graphic-orbit orbit-b"></span></div>
-          <h3>Belum ada link dibuat</h3>
-          <p>Masukkan nama tamu di sebelah kiri, lalu tekan tombol generate.</p>
+          <h3>Acan aya nanaon</h3>
+          <p>Asupek ngaran tamu di belah kiri, terus pencet tombol GASKEN.</p>
         </div>
         <div id="resultsArea" class="results-area" hidden>
           <div class="results-toolbar">
             <div><strong id="resultCount">0</strong><span> link berhasil dibuat</span></div>
             <div class="toolbar-actions">
-              <button id="copyAllBtn" class="secondary-button" type="button">▣ <span>Salin semua</span></button>
+              <button id="copyAllBtn" class="secondary-button" type="button">▣ <span>Salin kabeh</span></button>
               <button id="downloadBtn" class="icon-button" type="button" title="Download CSV" aria-label="Download CSV">↓</button>
             </div>
           </div>
           <div id="resultList" class="result-list"></div>
           <div class="results-foot">
-            <span>LINK MENGGUNAKAN URL ENCODING</span>
+            <span>LINK MENGGUNAKAN URL</span>
             <span id="duplicateNote"></span>
           </div>
         </div>
